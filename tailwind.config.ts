@@ -13,8 +13,9 @@ const config: Config = {
         fog: "#A3A3A3",
         bone: "#D4D4D4",
         snow: "#F5F5F5",
-        gold: "#C5A059",
-        navy: "#131B2E",
+        accent: "#DB0000",
+        gold: "#DB0000", // alias antigo de accent
+        navy: "#1F1F1F",
       },
       borderRadius: { surface: "24px", control: "18px", pill: "999px" },
       fontFamily: { display: ["var(--font-display)"], sans: ["var(--font-sans)"] },
