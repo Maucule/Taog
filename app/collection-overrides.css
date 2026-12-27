@@ -1,0 +1,29 @@
+.look-visual .garment {
+  position: absolute;
+  inset: 12% 11% 9%;
+  width: auto;
+  height: auto;
+  transform: none;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  z-index: 1;
+}
+.look-visual .garment::before,
+.look-visual .garment::after,
+.look-visual .garment .garment-mark,
+.look-visual .garment .garment-seam {
+  display: none;
+}
+.look-visual .garment-image {
+  object-fit: contain;
+  filter: drop-shadow(10px 14px 0 rgba(197, 160, 89, 0.14));
+}
+.look-visual[data-view="back"] .garment {
+  transform: none;
+}
+@media (max-width: 620px) {
+  .look-visual .garment {
+    inset: 13% 8% 8%;
+  }
+}

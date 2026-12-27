@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Showcase — Home"},{"path":"/login","title":"Showcase — Login"},{"path":"/admin/montras","title":"Showcase — Montras"},{"path":"/admin/montras/nova","title":"Showcase — New Montra"},{"path":"/admin/montras/:id/editar","title":"Showcase — Edit Montra"},{"path":"/m/:token","title":"Showcase — Public Montra"}]}
