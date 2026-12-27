@@ -17,7 +17,7 @@
 }
 .look-visual .garment-image {
   object-fit: contain;
-  filter: drop-shadow(10px 14px 0 rgba(197, 160, 89, 0.14));
+  filter: drop-shadow(10px 14px 0 rgba(219, 0, 0, 0.14));
 }
 .look-visual[data-view="back"] .garment {
   transform: none;
@@ -27,3 +27,4 @@
     inset: 13% 8% 8%;
   }
 }
+ 

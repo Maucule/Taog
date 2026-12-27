@@ -1,6 +1,6 @@
 .hero-reframed {
   padding: 72px 0 34px;
-  background: radial-gradient(circle at 80% 15%, rgba(19, 27, 46, 0.72), transparent 30%);
+  background: radial-gradient(circle at 80% 15%, rgba(31, 31, 31, 0.72), transparent 30%);
 }
 .hero-reframed .hero-grid {
   grid-template-columns: minmax(0, 0.82fr) minmax(320px, 1.18fr);
@@ -18,16 +18,16 @@
   position: relative;
   isolation: isolate;
   background:
-    linear-gradient(135deg, rgba(19, 27, 46, 0.96), rgba(23, 23, 23, 0.92)),
-    radial-gradient(circle at 65% 25%, rgba(197, 160, 89, 0.22), transparent 24%);
-  border-color: rgba(197, 160, 89, 0.42);
+    linear-gradient(135deg, rgba(31, 31, 31, 0.96), rgba(23, 23, 23, 0.92)),
+    radial-gradient(circle at 65% 25%, rgba(219, 0, 0, 0.22), transparent 24%);
+  border-color: rgba(219, 0, 0, 0.42);
 }
 .hero-video-stage::after {
   content: "";
   position: absolute;
   inset: 11px;
   z-index: -1;
-  border: 1px solid rgba(197, 160, 89, 0.22);
+  border: 1px solid rgba(219, 0, 0, 0.22);
   border-radius: 17px;
 }
 .hero-video-meta,
@@ -35,7 +35,7 @@
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  color: var(--gold);
+  color: var(--bone);
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 0.15em;
@@ -53,7 +53,7 @@
 .video-frame-lines::after {
   content: "";
   position: absolute;
-  background: rgba(197, 160, 89, 0.38);
+  background: rgba(219, 0, 0, 0.38);
 }
 .video-frame-lines::before {
   width: 1px;
@@ -72,7 +72,7 @@
   position: absolute;
   width: 8px;
   height: 8px;
-  border: 1px solid var(--gold);
+  border: 1px solid var(--accent);
   border-radius: 50%;
 }
 .video-frame-lines span:first-child {
@@ -89,8 +89,8 @@
   display: grid;
   place-items: center;
   align-self: center;
-  color: var(--ink);
-  background: var(--gold);
+  color: var(--snow);
+  background: var(--accent);
   border: 0;
   border-radius: 50%;
   cursor: pointer;
@@ -99,7 +99,7 @@
     background 0.18s ease;
 }
 .video-play:hover {
-  background: #d4b572;
+  background: var(--accent-hover);
   transform: scale(1.06);
 }
 .video-play:focus-visible {
@@ -121,7 +121,7 @@
   text-transform: uppercase;
 }
 .hero-scroll-note svg {
-  color: var(--gold);
+  color: var(--accent);
 }
 .collection-section {
   padding-top: 72px;
@@ -133,7 +133,7 @@
 }
 .look-card {
   padding: 11px;
-  border: 1px solid rgba(197, 160, 89, 0.2);
+  border: 1px solid rgba(219, 0, 0, 0.2);
   border-radius: 28px;
 }
 .look-visual {
@@ -192,26 +192,43 @@
 }
 .view-toggle:hover,
 .look-link:hover {
-  color: var(--gold);
+  color: var(--snow);
+  text-decoration-color: var(--accent);
 }
 .view-toggle:focus-visible,
 .look-link:focus-visible {
-  outline: 2px solid var(--gold);
+  outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
 .process-section {
   padding-top: 76px;
 }
 .step-icon {
-  color: var(--gold);
-  border-color: rgba(197, 160, 89, 0.38);
+  color: var(--accent);
+  border-color: rgba(219, 0, 0, 0.38);
 }
 .highlight {
-  background-color: var(--navy);
-  border-color: rgba(197, 160, 89, 0.3);
+  background-color: var(--accent);
+  border-color: var(--accent);
 }
 .highlight h2 {
   max-width: 660px;
+}
+.highlight p,
+.highlight .eyebrow,
+.highlight .muted {
+  color: var(--snow);
+}
+.highlight .button-primary {
+  background: var(--snow);
+  color: var(--ink);
+}
+.highlight .button-primary:hover {
+  background: var(--bone);
+}
+.highlight a:focus-visible,
+.highlight .button:focus-visible {
+  outline-color: var(--snow);
 }
 @media (max-width: 850px) {
   .hero-reframed .hero-grid {
