@@ -1,11 +1,7 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = { 
-    
-    reactStrictMode: true ,
-
-    experimental: {
-    serverActions: { bodySizeLimit: "6mb" },
-    },
- };
-
+const nextConfig = {
+  async rewrites() {
+    return { beforeFiles: [{ source: "/", destination: "/taog.html" }] };
+  },
+};
 export default nextConfig;
